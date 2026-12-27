@@ -1,3 +1,6 @@
+# Archived
+The code in this project is incredibly sloppy; I will work on a new save editor at some point. I don't recommend using this save editor, but I will keep it up for history purposes.
+
 # Mario & Luigi: Dream Team - SAVE EDITOR
 Work in progress save editor. Shoutouts to MacClelland for his save editor. *Please report bugs when you encounter them!*
 
